@@ -1,5 +1,5 @@
-Blank:
+Blank: http://imgur.com/XYxIyWv
 
-Regular:
+Regular: http://imgur.com/AAsO4GI
 
-Error:
+Error: http://imgur.com/AhJ2NNe
