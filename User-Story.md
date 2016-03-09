@@ -33,3 +33,12 @@ As a player, I want to be able to make bets during my turn if the rules of Black
 
 ### CONFIRMATION:
 
+
+### CARD: 
+As a player, I want my bet money to be doubled and added to my chips if I win the round, in order to be able to leave the game at any time with my money.
+
+### CONVERSATION:
+Implement logic that returns double the bet to the player if they win.
+
+### CONFIRMATION:
+
