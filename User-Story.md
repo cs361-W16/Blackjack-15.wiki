@@ -43,7 +43,8 @@ Every time the player hits the button the bet increases by one
 As a player, I want my bet money to be doubled and added to my chips if I win the round, in order to be able to leave the game at any time with my money.
 
 ### CONVERSATION:
-Implement logic that returns double the bet to the player if they win.
+Player will be able to double down to double his bet by hitting "Double Down."
 
 ### CONFIRMATION:
-When the dealer 
+Implement logic that returns double the bet to the player if they win.
+
